@@ -1,0 +1,5 @@
+timeout: 3m
+
+tags:
+  live:
+    timeout: 2x
