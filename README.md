@@ -12,7 +12,6 @@
 <p align="center">
   <img alt="Flutter" src="https://img.shields.io/badge/Flutter-stable-02569B?logo=flutter">
   <img alt="Platformlar" src="https://img.shields.io/badge/platform-Windows%2010%2F11%20%7C%20Android-0A1220">
-  <img alt="CI" src="https://github.com/furkantr1923/airtrace/actions/workflows/ci.yml/badge.svg">
   <img alt="Dil" src="https://img.shields.io/badge/aray%C3%BCz-T%C3%BCrk%C3%A7e-2F9BFF">
 </p>
 
